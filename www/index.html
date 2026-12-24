@@ -123,7 +123,7 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
     <div class="t">PressureOnce</div>
     <div class="s">Your cuff readings, kept</div>
   </div>
-  <button id="prochip" data-act="go-more">PRO &middot; $0.99</button>
+  <button id="prochip" data-act="go-more">FULL EDITION</button>
 </header>
 <main>
   <!-- ============ HOME / LANDING ============ -->
@@ -158,19 +158,19 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
     <div class="card">
       <h2 style="font-family:Sora; font-size:21px">The blood pressure log that can&rsquo;t lose your readings.</h2>
       <p>Your clinician asked you to keep a home blood-pressure log. The big tracker apps answer with weekly subscriptions, ads, free tiers that cap your readings &mdash; and histories that vanish behind a paywall or an update.</p>
-      <p>PressureOnce is a notebook, not a service. You take a reading with your own cuff, type the two numbers, and they stay on this phone: every reading, forever, free. No account. No cloud. No ads. Nothing that can be taken away.</p>
-      <p><strong>New: guided sessions.</strong> Clinics don&rsquo;t trust a single rushed number &mdash; they rest you first, then average two or three readings taken a minute apart. PressureOnce walks you through exactly that: a short technique checklist, a 5-minute rest timer, your readings a minute apart, and the session average saved to your log with every individual reading kept inside it. Free, like the log itself.</p>
+      <p>PressureOnce is a notebook, not a service. You take a reading with your own cuff, type the two numbers, and they stay on this phone: every reading, forever. No account. No cloud. No ads. Nothing that can be taken away.</p>
+      <p><strong>New: guided sessions.</strong> Clinics don&rsquo;t trust a single rushed number &mdash; they rest you first, then average two or three readings taken a minute apart. PressureOnce walks you through exactly that: a short technique checklist, a 5-minute rest timer, your readings a minute apart, and the session average saved to your log with every individual reading kept inside it.</p>
     </div>
     <div class="strip"><strong>A log, not a monitor.</strong> PressureOnce does not measure your blood pressure and no phone can &mdash; your cuff takes the reading; this app keeps the record. It does not diagnose or interpret your readings. Share your log with your clinician and talk to them about what your readings mean.</div>
     <div class="grid2">
       <div class="card" style="margin-bottom:0">
-        <h3>Free</h3>
-        <div class="pill" style="margin:8px 0">FREE, FOREVER</div>
+        <h3>The log</h3>
+        <div class="pill" style="margin:8px 0">INCLUDED</div>
         <p class="small" style="margin:6px 0">&#10003; Unlimited readings &mdash; no cap, ever<br>&#10003; Guided sessions: checklist, rest timer, readings a minute apart, averaged for you<br>&#10003; Full history, grouped by day<br>&#10003; Averages: overall, 7-day, 30-day<br>&#10003; Left/right arm, pulse, notes<br>&#10003; Medication check-off on every entry<br>&#10003; One-tap repeat of your last reading<br>&#10003; Measurement reminders &mdash; morning &amp; evening nudges on the days you choose</p>
       </div>
       <div class="card" style="margin-bottom:0">
-        <h3>Pro</h3>
-        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
+        <h3>Also included</h3>
+        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">EVERYTHING INCLUDED</div>
         <p class="small" style="margin:6px 0">&#10003; Up to 4 profiles &mdash; the whole household on one cuff<br>&#10003; Doctor visit pack (PDF): averages, morning vs evening, your medication list, session detail<br>&#10003; CSV export<br>&#10003; Full stats: 90-day, morning vs evening, weekly table<br>&#10003; Backup &amp; restore &mdash; a file you own</p>
       </div>
     </div>
@@ -181,11 +181,11 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
         <li>For a quick single entry, tap <strong>+</strong> and type the top number (systolic), the bottom number (diastolic), and your pulse if the cuff shows one.</li>
         <li>In a hurry? <strong>Repeat last reading</strong> fills the form with your previous numbers &mdash; adjust what changed and save.</li>
         <li>Pick the arm you used, tick any medications you had taken, add a note if you want, and save. That&rsquo;s the whole job.</li>
-        <li>Sharing one cuff at home? Pro keeps up to 4 people&rsquo;s logs separate &mdash; switch profiles at the top of this page.</li>
+        <li>Sharing one cuff at home? PressureOnce keeps up to 4 people&rsquo;s logs separate &mdash; switch profiles at the top of this page.</li>
         <li>Your log groups readings by day; Averages shows your overall, 7-day and 30-day numbers.</li>
-        <li>Want a nudge? Open More &rarr; Measurement reminders and set a morning and/or evening time on the days you choose &mdash; free, and set on this phone only.</li>
-        <li>Before an appointment, open More and export the doctor visit pack (Pro) to print or share.</li>
-        <li>Back up from More (Pro) whenever you like &mdash; the file is yours, and restoring it never needs an account or a subscription.</li>
+        <li>Want a nudge? Open More &rarr; Measurement reminders and set a morning and/or evening time on the days you choose &mdash; set on this phone only.</li>
+        <li>Before an appointment, open More and export the doctor visit pack to print or share.</li>
+        <li>Back up from More whenever you like &mdash; the file is yours, and restoring it never needs an account or a subscription.</li>
       </ol>
     </div>
     <p class="tiny muted" style="text-align:center; margin:18px 0 4px">PressureOnce has no internet permission at all &mdash; your readings physically cannot leave this phone through the app.</p>
@@ -213,11 +213,7 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
     <div class="card">
       <h3>Full stats</h3>
       <div id="avgpro"></div>
-      <div class="lock" id="avglock">
-        <p style="margin:0 0 8px"><strong>Full stats are Pro</strong></p>
-        <p class="small muted" style="margin:0 0 10px">90-day average, morning vs evening, a weekly table and your highest/lowest readings &mdash; $0.99, one time.</p>
-        <button class="btn" data-act="go-more">See Pro</button>
-      </div>
+      <div class="lock" id="avglock" style="display:none"></div>
     </div>
   </section>
 
@@ -238,7 +234,7 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
   <section class="view" id="v-reminders">
     <button class="backbtn" data-act="rem-back">&#8249; More</button>
     <div class="card">
-      <h3>Measurement reminders <span class="pill" style="margin-left:6px">FREE</span></h3>
+      <h3>Measurement reminders</h3>
       <p class="small muted" style="margin-top:4px">A gentle nudge at the times you choose, so a reading does not get forgotten. Reminders are free, like the log itself &mdash; keeping a steady routine is the whole point of a home log. Tapping a reminder opens your log.</p>
       <label>Reminders</label>
       <div class="seg" id="rem-master">
@@ -282,8 +278,8 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
   <!-- ============ MORE ============ -->
   <section class="view" id="v-more">
     <div class="card">
-      <h3 id="prohead">PressureOnce Pro</h3>
-      <p class="small" id="prodesc">One payment of $0.99. No subscription, no account, nothing recurring &mdash; the way the incumbents should have sold it.</p>
+      <h3 id="prohead">Everything is included</h3>
+      <p class="small" id="prodesc">PressureOnce is a paid app, bought once at download. Every feature is unlocked from the first open &mdash; no in-app purchases, no subscription, no account, nothing held back.</p>
       <div id="profeatures" class="small" style="margin:8px 0">
         &#10003; Up to 4 profiles &mdash; the whole household on one cuff<br>
         &#10003; Doctor visit pack (PDF report)<br>
@@ -291,16 +287,13 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
         &#10003; Full stats &mdash; 90-day, morning vs evening, weekly<br>
         &#10003; Backup &amp; restore in a plain file you own
       </div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
-      <p class="tiny muted" id="billingnote" style="margin-top:10px"></p>
     </div>
     <div class="card">
-      <h3>Profiles <span class="pill" style="margin-left:6px">PRO &middot; UP TO 4</span></h3>
+      <h3>Profiles <span class="pill" style="margin-left:6px">UP TO 4</span></h3>
       <p class="small muted">One cuff, several people. Each profile keeps its own readings, sessions and stats &mdash; nothing mixes.</p>
       <div id="proflist"></div>
       <button class="btn ghost block" data-act="prof-add" style="margin-top:10px">Add a profile</button>
-      <p class="tiny muted" id="prof-lock-note" style="margin-top:8px; display:none">Multiple profiles are Pro &mdash; $0.99, one time. Your first profile is always free and unlimited.</p>
+      <p class="tiny muted" id="prof-lock-note" style="margin-top:8px; display:none"></p>
     </div>
     <div class="card">
       <h3>My medications &middot; <span id="medprof">Me</span></h3>
@@ -312,13 +305,13 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
       </div>
     </div>
     <div class="card">
-      <h3>Measurement reminders <span class="pill" style="margin-left:6px">FREE</span></h3>
+      <h3>Measurement reminders</h3>
       <p class="small muted">Morning and/or evening nudges on the days you choose &mdash; set on this phone only.</p>
       <div class="kv"><span>Status</span><span id="more-remstatus">Off</span></div>
       <button class="btn ghost block" data-act="go-reminders" style="margin-top:10px">Set up reminders</button>
     </div>
     <div class="card">
-      <h3>Export &amp; backup <span class="pill" style="margin-left:6px">PRO</span></h3>
+      <h3>Export &amp; backup</h3>
       <p class="small muted">Files land in this app&rsquo;s downloads folder on your phone. Exports cover the profile you&rsquo;re viewing.</p>
       <button class="btn block" data-act="export-pdf">Doctor visit pack (PDF)</button>
       <button class="btn ghost block" data-act="export-csv" style="margin-top:8px">CSV of all readings</button>
@@ -330,7 +323,7 @@ input[type="time"]{font-family:"Sora","Inter",sans-serif; font-variant-numeric:t
       <h3>About this log</h3>
       <p class="small">PressureOnce is a record-keeping notebook. <strong>It does not measure blood pressure</strong> &mdash; readings come from your own cuff, typed in by you. <strong>It does not diagnose, classify or interpret your readings</strong>, and it is not a medical device. Bring the PDF to your appointments and talk to your clinician about what your readings mean.</p>
       <div class="kv"><span>Appearance</span><button class="btn ghost" style="min-height:40px; padding:6px 14px" data-act="theme" id="themebtn">Dark</button></div>
-      <div class="kv"><span>Pro status</span><span id="more-prostatus">Not active</span></div>
+      <div class="kv"><span>Edition</span><span id="more-prostatus">Full edition — everything included</span></div>
       <div class="kv"><span>Readings stored</span><span class="num" id="more-count">0</span></div>
     </div>
     <div class="card">
@@ -461,7 +454,7 @@ function load(){
   return blankState();
 }
 function save(){try{localStorage.setItem(LS2,JSON.stringify(S))}catch(e){}}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true} /* UNLOCKED full edition (2026-12-24): paid-upfront build, entitlement pinned — no IAP exists in this app */
 function proSrc(){try{return localStorage.getItem(LSPS)||''}catch(e){return ''}}
 function setPro(v,src){try{localStorage.setItem(LSP,v?'1':'0');if(v&&src)localStorage.setItem(LSPS,src)}catch(e){}}
 function $(id){return document.getElementById(id)}
@@ -631,7 +624,7 @@ window.__onReviewResult=function(apiShown){};
 function render(){renderHome();renderLog();renderAvg();renderMore();renderReminders();
   document.querySelectorAll('#tabbar button').forEach(function(b){b.classList.toggle('on',b.dataset.tab===curView)});
   $('fab').classList.toggle('on',curView==='home'||curView==='log');
-  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  var chip=$('prochip'); chip.textContent='FULL EDITION'; chip.classList.add('owned')
   document.documentElement.dataset.theme=S.theme||'dark';
 }
 function renderHome(){
@@ -639,7 +632,7 @@ function renderHome(){
   $('heroprof').textContent=name.toUpperCase();
   var chips='';
   S.profiles.forEach(function(p){chips+='<button class="profchip'+(p.id===S.activeProfile?' on':'')+'" data-act="prof-switch" data-id="'+p.id+'">'+esc(p.name)+'</button>'});
-  if(isPro()&&S.profiles.length<4)chips+='<button class="profchip" data-act="prof-add">+ Profile</button>';
+  if(S.profiles.length<4)chips+='<button class="profchip" data-act="prof-add">+ Profile</button>';
   $('profrow').innerHTML='<span class="tiny muted" style="letter-spacing:.08em; width:100%">LOGGING FOR</span>'+chips;
   $('resume-strip').style.display=sessDraft?'':'none';
   if(latest){$('heronum').textContent=latest.sys+'/'+latest.dia;
@@ -709,7 +702,7 @@ function renderMore(){
   $('more-count').textContent=PR().length;
   $('medprof').textContent=profName(S.activeProfile);
   $('themebtn').textContent=(S.theme==='light')?'Light':'Dark';
-  $('more-prostatus').textContent=isPro()?'Active — purchased':'Not active';
+  $('more-prostatus').textContent='Full edition — everything included';
   var pl='';
   S.profiles.forEach(function(p){
     var n=S.readings.filter(function(r){return r.profile===p.id}).length;
@@ -728,23 +721,12 @@ function renderMore(){
     ml+='<div class="kv"><span>'+esc(m.name)+'</span><button class="btn ghost small" data-act="med-del" data-id="'+m.id+'">Remove</button></div>';
   });
   $('medlist').innerHTML=ml;
-  var bn=$('buybtn');
-  if(isPro()){bn.textContent='Pro owned — thank you.';bn.disabled=true;$('restorebtn').style.display='none';
-    $('prodesc').textContent='Pro is active on this device — profiles, visit pack, CSV, full stats, backup and restore are all yours, forever.'}
-  else{bn.disabled=false;$('restorebtn').style.display='';
-    var b=window.__billing;
-    bn.textContent=(b&&b.status==='ready'&&b.price)?('Unlock Pro · '+b.price):'Unlock Pro · $0.99'}
-  billingNote();
+  /* UNLOCKED: no buy/restore UI exists in this edition; nothing to render. */
 }
-function billingNote(){var b=window.__billing,el=$('billingnote');if(!el)return;
-  if(isPro()){el.textContent='Pro is active on this device.';return}
-  if(!b){el.textContent='';return}
-  if(b.status==='unavailable'){el.textContent="App Store isn't reachable on this device, so checkout is unavailable here. On your phone with Play installed, this button checks out through App Store."}
-  else if(b.status==='ready'){el.textContent='Checkout runs through App Store on this device.'}
-  else{el.textContent=''}}
+function billingNote(){/* UNLOCKED full edition: no billing surface. */}
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true,'purchase');renderMore()}catch(e){}};
+window.__onBilling=function(json){/* UNLOCKED full edition: no IAP; billing callbacks are inert. */};
 window.__onNativeResume=function(){if(typeof sessTick==='function')sessTick();if(typeof syncReminders==='function')syncReminders('resume');render()};
 
 /* ---------------- navigation + back ---------------- */
@@ -769,7 +751,7 @@ function askText(title,initial,cb){$('text-title').textContent=title;$('text-inp
 function switchProfile(id){if(!S.profiles.some(function(p){return p.id===id}))return;
   S.activeProfile=id; save(); render(); toast('Logging for '+profName(id))}
 function addProfileFlow(){
-  if(!isPro()){go('more');toast('Multiple profiles are Pro — $0.99, one time');return}
+  if(!isPro()){go('more');return}
   if(S.profiles.length>=4){toast('Four profiles is the limit');return}
   askText('Add a profile','',function(name){
     var id='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
@@ -1161,8 +1143,8 @@ document.addEventListener('click',function(e){
   else if(act==='cf-yes'){var cb=cfCb;cfCb=null;closeSheets();if(cb)cb()}
   else if(act==='cf-no'){$('sheet-confirm').classList.remove('on');cfCb=null}
   else if(act==='edit-delete'){if(curEdit){var id=curEdit;askConfirm('Delete this reading?','This cannot be undone.','Delete reading',function(){S.readings=S.readings.filter(function(x){return x.id!==id});save();render();toast('Reading deleted')})}}
-  else if(act==='buy'){if(window.BillingBridge)BillingBridge.buy()}
-  else if(act==='restore-purchase'){if(window.BillingBridge)BillingBridge.restore()}
+  else if(act==='buy'){/* UNLOCKED: no purchase path in this edition */}
+  else if(act==='restore-purchase'){/* UNLOCKED: no purchase path in this edition */}
   else if(act==='prof-switch')switchProfile(el.dataset.id);
   else if(act==='prof-add')addProfileFlow();
   else if(act==='prof-rename'){var p=S.profiles.filter(function(x){return x.id===el.dataset.id})[0];
@@ -1199,10 +1181,10 @@ document.addEventListener('click',function(e){
   else if(act==='sess-third'){sessDraft.step='wait3';sessPersist();renderSession();sessStartTimer(60)}
   else if(act==='sess-to-summary'){sessDraft.step='summary';sessPersist();renderSession()}
   else if(act==='sess-save')sessSave();
-  else if(act==='export-pdf'){if(!isPro()){toast('The visit pack is Pro');return} if(!PR().length){toast('Log a reading first');return} download('pressureonce-visit-pack-'+slug(profName(S.activeProfile))+'.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('Visit pack saved to downloads')}
-  else if(act==='export-csv'){if(!isPro()){toast('CSV export is Pro');return} if(!PR().length){toast('Log a reading first');return} download('pressureonce-readings.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV saved to downloads')}
-  else if(act==='backup'){if(!isPro()){toast('Backup is Pro');return} doBackup()}
-  else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');return} $('restorefile').click()}
+  else if(act==='export-pdf'){if(!isPro()){return} if(!PR().length){toast('Log a reading first');return} download('pressureonce-visit-pack-'+slug(profName(S.activeProfile))+'.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('Visit pack saved to downloads')}
+  else if(act==='export-csv'){if(!isPro()){return} if(!PR().length){toast('Log a reading first');return} download('pressureonce-readings.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV saved to downloads')}
+  else if(act==='backup'){if(!isPro()){return} doBackup()}
+  else if(act==='restore-open'){if(!isPro()){return} $('restorefile').click()}
   else if(act==='go-reminders')go('reminders');
   else if(act==='rem-back')go('more');
   else if(act==='rem-master'){REM.enabled=el.dataset.on==='1';saveReminders();syncReminders('change');renderReminders();toast(REM.enabled?'Reminders on':'Reminders off')}
